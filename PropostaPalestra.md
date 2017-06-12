@@ -1,6 +1,6 @@
 # Propostas de palestras para o minievento no FTSL 2017
 
-Adicione suas propostas no final do arquivo.
+Adicione suas propostas ao final do arquivo.
 
 ## Informações necessárias
 
