@@ -49,3 +49,14 @@ Adicione suas propostas ao final do arquivo seguindo o modelo abaixo.
 6. Linha da palestra Infraestrutura e Redes
 7. Nível da plateia: Intermediário
 8. Tempo de duração: 50 minutos
+
+### Título: Criando Bots para Slack com Python
+
+1. Descrição: Nessa palestra demonstrarei como usar Python para criar bots para o Slack, um dos clientes de chat mais utilizados no mundo hoje para times de desenvolvimento.  Durante a palestra iremos implementar alguns comandos para o bot, como verificação do tempo, leitura de notícias, etc.
+2. Nome do palestrante: Ellison
+3. E-mail ou login no FTSL: ellisonleao
+4. Telefone para contato: Informado no sistema do FTSL
+5. Minicurrículo do palestrante: 7 anos de experiência com web/engenharia de software criando vários projetos que mudaram a vida de pessoas. Bacharel em Ciência da Computação (UFAL) . Pós graduado em Desenvolvimento de Jogos (PUC-PR).
+6. Linha da palestra: Redes Sociais
+7. Nível da plateia: Intermediário 
+8. Tempo de duração da palestra: 50 min
